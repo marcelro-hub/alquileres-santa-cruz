@@ -7,7 +7,7 @@ Aplicación de análisis del mercado de alquileres de departamentos en Santa Cru
 A partir de anuncios en texto libre (Facebook Marketplace, portales inmobiliarios), extrae y estructura automáticamente:
 
 - **Zona / barrio** (Equipetrol, Las Palmas, Urbarí, Zona Norte…) y **anillo**
-- **Metros²**,  **dormitorios**,  **baños**
+- **Metros²**, **dormitorios**, **baños**
 - **Amoblado / sin amoblar** (con manejo de negaciones lingüísticas)
 - **Garaje**, tipo de propiedad (departamento / casa / monoambiente / oficina / penthouse)
 - **Términos del contrato**: meses de adelanto, meses de garantía, comisión inmobiliaria
