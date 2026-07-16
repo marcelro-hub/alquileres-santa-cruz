@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.local.example
+**/.env
+node_modules/
+web/.next/
+web/.vercel/
+.DS_Store
+Thumbs.db
